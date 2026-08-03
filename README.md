@@ -2,14 +2,6 @@
 🚀 RKS Open Data Declaration Scraper
 ======================================================================
 
-A high-performance, asynchronous Python scraper designed to download, 
-extract, and parse financial declaration records from the RKS Government 
-Open Data API.
-
-Built with an Event-Loop friendly architecture, it handles non-blocking 
-network requests, offloads heavy Excel processing to separate threads, 
-and saves structured JSON reports efficiently.
-
 
 ----------------------------------------------------------------------
 📁 Project Structure
@@ -80,20 +72,3 @@ Output Directories:
   events and retry errors.
 * results/: Final JSON outputs (report_DD-MM-YYYY_HH-MM.json) containing 
   all parsed declaration records.
-
-
-----------------------------------------------------------------------
-🛡️ Exception & Error Handling
-----------------------------------------------------------------------
-The scraper is equipped with built-in resilience:
-* Retry Mechanism: Automatically retries failed API calls with exponential 
-  backoff before throwing an error.
-* Global Error Counter: Logs and prints total failed attempts at the end 
-  of execution for easy monitoring.
-
-
-----------------------------------------------------------------------
-📄 License
-----------------------------------------------------------------------
-Distributed under the MIT License.
-EOF
