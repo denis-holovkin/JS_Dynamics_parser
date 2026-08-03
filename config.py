@@ -1,0 +1,3 @@
+CONCURRENT_LIMIT = 25
+DECLARATIONS_LIMIT = 100
+X_API_KEY = 'od_portal_apkOpenData_7f3a9c2e1b4d8e6f'

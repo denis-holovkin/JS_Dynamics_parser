@@ -1,0 +1,7 @@
+# .gitignore
+logs/
+results/
+__pycache__/
+.venv/
+venv/
+.env
