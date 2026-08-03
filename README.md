@@ -1,11 +1,8 @@
-======================================================================
-🚀 RKS Open Data Declaration Scraper
-======================================================================
+# RKS Open Data Declaration Scraper
 
+## Project Structure
 
-----------------------------------------------------------------------
-📁 Project Structure
-----------------------------------------------------------------------
+```text
 .
 ├── config.py             # Global configurations, API keys, and execution limits
 ├── api_client.py         # Asynchronous HTTP requests and API endpoints communication
@@ -13,62 +10,64 @@
 ├── helper_functions.py   # User-Agent rotation and output data templates
 ├── main.py               # Orchestrator, asyncio queue workers, and logger initialization
 ├── requirements.txt      # Project dependencies
-└── README.txt            # Project documentation
+└── README.md             # Project documentation
+```
 
+##  Installation & Setup
 
-----------------------------------------------------------------------
-⚙️ Installation & Setup
-----------------------------------------------------------------------
+### 1. Clone the Repository
 
-1. Clone the Repository
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
 
-2. Set Up a Virtual Environment (Recommended)
-   # On macOS/Linux
-   python3 -m venv .venv
-   source .venv/bin/activate
+### 2. Set Up a Virtual Environment
 
-   # On Windows
-   python -m venv .venv
-   .venv\Scripts\activate
+**macOS / Linux**
 
-3. Install Dependencies
-   Install all required libraries specified in the `requirements.txt` file:
-   pip install -r requirements.txt
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
+**Windows**
 
-----------------------------------------------------------------------
-🎛️ Configuration
-----------------------------------------------------------------------
-All runtime behavior can be tweaked inside the `config.py` file without 
-modifying the core codebase:
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+```
 
-# config.py
+### 3. Install Dependencies
 
+```bash
+pip install -r requirements.txt
+```
+
+## ️ Configuration
+
+Edit `config.py`:
+
+```python
 # Your API Key for the RKS Open Data platform
 X_API_KEY = "your_api_key_here"
 
 # Maximum number of concurrent workers (HTTP requests & Excel parsing)
-CONCURRENT_LIMIT = 5 
+CONCURRENT_LIMIT = 25 
 
 # Maximum number of declarations to process (set to None or 0 to fetch ALL)
 DECLARATIONS_LIMIT = 100 
+```
 
-💡 Tip: Adjust CONCURRENT_LIMIT depending on your network bandwidth and 
-system CPU cores. For testing runs, set DECLARATIONS_LIMIT = 10 to verify 
-output before running a full scrape.
+>  **Tip:** Adjust `CONCURRENT_LIMIT` based on your CPU and network. For testing, set `DECLARATIONS_LIMIT = 10`.
 
+##  Running the Scraper
 
-----------------------------------------------------------------------
-🚀 Running the Scraper
-----------------------------------------------------------------------
-Once your configuration and dependencies are set up, run the orchestrator:
-
+```bash
 python main.py
+```
 
-Output Directories:
-* logs/: Detailed log files (log_DD-MM-YYYY_HH-MM.log) tracking system 
-  events and retry errors.
-* results/: Final JSON outputs (report_DD-MM-YYYY_HH-MM.json) containing 
-  all parsed declaration records.
+## 📂 Output Directories
+
+- **logs/** – Detailed log files (`log_DD-MM-YYYY_HH-MM.log`)
+- **results/** – Final JSON reports (`report_DD-MM-YYYY_HH-MM.json`)
