@@ -18,8 +18,8 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/denis-holovkin/JS_Dynamics_parser.git
+cd JS_Dynamics_parser
 ```
 
 ### 2. Set Up a Virtual Environment
@@ -59,7 +59,7 @@ CONCURRENT_LIMIT = 25
 DECLARATIONS_LIMIT = 100 
 ```
 
->  **Tip:** Adjust `CONCURRENT_LIMIT` based on your CPU and network. For testing, set `DECLARATIONS_LIMIT = 10`.
+>  **Tip:** Adjust `CONCURRENT_LIMIT` based on your CPU and network. For testing, set `DECLARATIONS_LIMIT = 15`.
 
 ##  Running the Scraper
 
